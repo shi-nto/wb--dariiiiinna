@@ -1,0 +1,168 @@
+{
+  "resources/css/app.css": {
+    "file": "assets/app-C6G_3qQV.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/app.jsx": {
+    "file": "assets/app-Dh5hfVvy.js",
+    "name": "app",
+    "src": "resources/js/app.jsx",
+    "isEntry": true,
+    "css": [
+      "assets/app-DOQGG0hL.css"
+    ],
+    "assets": [
+      "assets/Satoshi-Light-IqwJ_ZjS.woff2",
+      "assets/Satoshi-Light-C_dmkKXz.woff",
+      "assets/Satoshi-Light-B82kzbU-.ttf",
+      "assets/Satoshi-LightItalic-C9iuU4v7.woff2",
+      "assets/Satoshi-LightItalic-B9L6s97T.woff",
+      "assets/Satoshi-LightItalic-BAhuxY-A.ttf",
+      "assets/Satoshi-Regular-CPM9dct4.woff2",
+      "assets/Satoshi-Regular-CWSyEjGv.woff",
+      "assets/Satoshi-Regular-DToFXog2.ttf",
+      "assets/Satoshi-Italic-wVmEEc6M.woff2",
+      "assets/Satoshi-Italic-BPCXRxzy.woff",
+      "assets/Satoshi-Italic-FMxkCD8o.ttf",
+      "assets/Satoshi-Medium-ByP-Zb-9.woff2",
+      "assets/Satoshi-Medium-DDwDPeBg.woff",
+      "assets/Satoshi-Medium-DOt9kM-a.ttf",
+      "assets/Satoshi-MediumItalic-BxR-IcRj.woff2",
+      "assets/Satoshi-MediumItalic-BPTJUpxz.woff",
+      "assets/Satoshi-MediumItalic-BUFVYoD2.ttf",
+      "assets/Satoshi-Bold-Bd5kKQ_U.woff2",
+      "assets/Satoshi-Bold-C2PhLWFc.woff",
+      "assets/Satoshi-Bold-CPly9kH5.ttf",
+      "assets/Satoshi-BoldItalic-CAjvAcxR.woff2",
+      "assets/Satoshi-BoldItalic-DQ7B0PfL.woff",
+      "assets/Satoshi-BoldItalic-tClQcAb-.ttf",
+      "assets/Satoshi-Black-DjnQuuRz.woff2",
+      "assets/Satoshi-Black-D3hzT7Um.woff",
+      "assets/Satoshi-Black-CizHyRqb.ttf",
+      "assets/Satoshi-BlackItalic-ChCbTD27.woff2",
+      "assets/Satoshi-BlackItalic-D8Ai_S3C.woff",
+      "assets/Satoshi-BlackItalic-CvIpOoSh.ttf"
+    ]
+  },
+  "resources/js/tailadmin/fonts/Satoshi-Black.ttf": {
+    "file": "assets/Satoshi-Black-CizHyRqb.ttf",
+    "src": "resources/js/tailadmin/fonts/Satoshi-Black.ttf"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-Black.woff": {
+    "file": "assets/Satoshi-Black-D3hzT7Um.woff",
+    "src": "resources/js/tailadmin/fonts/Satoshi-Black.woff"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-Black.woff2": {
+    "file": "assets/Satoshi-Black-DjnQuuRz.woff2",
+    "src": "resources/js/tailadmin/fonts/Satoshi-Black.woff2"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-BlackItalic.ttf": {
+    "file": "assets/Satoshi-BlackItalic-CvIpOoSh.ttf",
+    "src": "resources/js/tailadmin/fonts/Satoshi-BlackItalic.ttf"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-BlackItalic.woff": {
+    "file": "assets/Satoshi-BlackItalic-D8Ai_S3C.woff",
+    "src": "resources/js/tailadmin/fonts/Satoshi-BlackItalic.woff"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-BlackItalic.woff2": {
+    "file": "assets/Satoshi-BlackItalic-ChCbTD27.woff2",
+    "src": "resources/js/tailadmin/fonts/Satoshi-BlackItalic.woff2"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-Bold.ttf": {
+    "file": "assets/Satoshi-Bold-CPly9kH5.ttf",
+    "src": "resources/js/tailadmin/fonts/Satoshi-Bold.ttf"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-Bold.woff": {
+    "file": "assets/Satoshi-Bold-C2PhLWFc.woff",
+    "src": "resources/js/tailadmin/fonts/Satoshi-Bold.woff"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-Bold.woff2": {
+    "file": "assets/Satoshi-Bold-Bd5kKQ_U.woff2",
+    "src": "resources/js/tailadmin/fonts/Satoshi-Bold.woff2"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-BoldItalic.ttf": {
+    "file": "assets/Satoshi-BoldItalic-tClQcAb-.ttf",
+    "src": "resources/js/tailadmin/fonts/Satoshi-BoldItalic.ttf"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-BoldItalic.woff": {
+    "file": "assets/Satoshi-BoldItalic-DQ7B0PfL.woff",
+    "src": "resources/js/tailadmin/fonts/Satoshi-BoldItalic.woff"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-BoldItalic.woff2": {
+    "file": "assets/Satoshi-BoldItalic-CAjvAcxR.woff2",
+    "src": "resources/js/tailadmin/fonts/Satoshi-BoldItalic.woff2"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-Italic.ttf": {
+    "file": "assets/Satoshi-Italic-FMxkCD8o.ttf",
+    "src": "resources/js/tailadmin/fonts/Satoshi-Italic.ttf"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-Italic.woff": {
+    "file": "assets/Satoshi-Italic-BPCXRxzy.woff",
+    "src": "resources/js/tailadmin/fonts/Satoshi-Italic.woff"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-Italic.woff2": {
+    "file": "assets/Satoshi-Italic-wVmEEc6M.woff2",
+    "src": "resources/js/tailadmin/fonts/Satoshi-Italic.woff2"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-Light.ttf": {
+    "file": "assets/Satoshi-Light-B82kzbU-.ttf",
+    "src": "resources/js/tailadmin/fonts/Satoshi-Light.ttf"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-Light.woff": {
+    "file": "assets/Satoshi-Light-C_dmkKXz.woff",
+    "src": "resources/js/tailadmin/fonts/Satoshi-Light.woff"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-Light.woff2": {
+    "file": "assets/Satoshi-Light-IqwJ_ZjS.woff2",
+    "src": "resources/js/tailadmin/fonts/Satoshi-Light.woff2"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-LightItalic.ttf": {
+    "file": "assets/Satoshi-LightItalic-BAhuxY-A.ttf",
+    "src": "resources/js/tailadmin/fonts/Satoshi-LightItalic.ttf"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-LightItalic.woff": {
+    "file": "assets/Satoshi-LightItalic-B9L6s97T.woff",
+    "src": "resources/js/tailadmin/fonts/Satoshi-LightItalic.woff"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-LightItalic.woff2": {
+    "file": "assets/Satoshi-LightItalic-C9iuU4v7.woff2",
+    "src": "resources/js/tailadmin/fonts/Satoshi-LightItalic.woff2"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-Medium.ttf": {
+    "file": "assets/Satoshi-Medium-DOt9kM-a.ttf",
+    "src": "resources/js/tailadmin/fonts/Satoshi-Medium.ttf"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-Medium.woff": {
+    "file": "assets/Satoshi-Medium-DDwDPeBg.woff",
+    "src": "resources/js/tailadmin/fonts/Satoshi-Medium.woff"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-Medium.woff2": {
+    "file": "assets/Satoshi-Medium-ByP-Zb-9.woff2",
+    "src": "resources/js/tailadmin/fonts/Satoshi-Medium.woff2"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-MediumItalic.ttf": {
+    "file": "assets/Satoshi-MediumItalic-BUFVYoD2.ttf",
+    "src": "resources/js/tailadmin/fonts/Satoshi-MediumItalic.ttf"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-MediumItalic.woff": {
+    "file": "assets/Satoshi-MediumItalic-BPTJUpxz.woff",
+    "src": "resources/js/tailadmin/fonts/Satoshi-MediumItalic.woff"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-MediumItalic.woff2": {
+    "file": "assets/Satoshi-MediumItalic-BxR-IcRj.woff2",
+    "src": "resources/js/tailadmin/fonts/Satoshi-MediumItalic.woff2"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-Regular.ttf": {
+    "file": "assets/Satoshi-Regular-DToFXog2.ttf",
+    "src": "resources/js/tailadmin/fonts/Satoshi-Regular.ttf"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-Regular.woff": {
+    "file": "assets/Satoshi-Regular-CWSyEjGv.woff",
+    "src": "resources/js/tailadmin/fonts/Satoshi-Regular.woff"
+  },
+  "resources/js/tailadmin/fonts/Satoshi-Regular.woff2": {
+    "file": "assets/Satoshi-Regular-CPM9dct4.woff2",
+    "src": "resources/js/tailadmin/fonts/Satoshi-Regular.woff2"
+  }
+}
